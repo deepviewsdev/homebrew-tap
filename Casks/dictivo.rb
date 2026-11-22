@@ -1,6 +1,6 @@
 cask "dictivo" do
-  version "0.3.57"
-  sha256 "27d959598e40e557d3dbb1334ff1c33cf02ea68c48d6f1eacd959e37c0362257"
+  version "0.3.58"
+  sha256 "a71aa063e537b1752abf8b7e895208e9c7eed0c3e575dd729e863a777d40686d"
 
   url "https://downloads.dictivo.app/v#{version}/Dictivo_#{version}_universal.dmg"
   name "Dictivo"
